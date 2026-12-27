@@ -1,0 +1,8 @@
+Base video model: Wan-AI/Wan2.1-T2V-1.3B, by the Wan team (Alibaba).
+Video weights and VAE were obtained from the Comfy-Org repackaged checkpoints.
+UMT5 is by Google; the encoder GGUF conversion is by city96.
+Off Grid AI converted the video generator to Q8_0 and Q4_K on 2026-10-15.
+The calibrated Q4_K variant uses a limited, single-scene activation importance matrix.
+The original VAE and city96 encoder are distributed without modification in off-grid-ai/Video-Companions-GGUF.
+The base checkpoints and encoder are distributed under Apache-2.0.
+See LICENSE.txt and the source links in README.md.
